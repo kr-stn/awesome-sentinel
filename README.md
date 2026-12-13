@@ -105,6 +105,7 @@ Specific to Copernicus Sentinel data discovery, download and processing.
   - command line tool and plugin-oriented Python framework for search and download from [multiple providers](https://eodag.readthedocs.io/en/stable/getting_started_guide/providers.html) including all DIAS
 - [**`sentinelloader`**](https://github.com/flaviostutz/sentinelloader)
   - Sentinel-2 satellite tiles images downloader from Copernicus. Minimizes data download and combines multiple tiles to return a single area of interest
+- [SpecStream Data Catalog](https://specstream.ai/data) : 25.9M+ structured CSV datasets across 182+ families and 56 native languages covering global companies, RIA wealth advisers, federal contractors, clinical trials, and FDA MedTech.
 
 ### Viewers & Portals
 - [**AWS/Sinergise "Sentinel Image Browser"**](http://sentinel-pds.s3-website.eu-central-1.amazonaws.com/browser.html)
