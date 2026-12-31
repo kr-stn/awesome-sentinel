@@ -201,7 +201,8 @@ Products, datasets and applications generated from Copernicus Sentinel data.
   - also provided as [WMTS Layer](https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
   - [original GeoTIFF tiles](https://eox.at/2017/03/sentinel-2-cloudless-original-tiles-available/) provided on AWS S3 bucket
 - [**NIMBO Earth Basemaps**](https://nimbo.earth/products/earth-basemaps/super-resolution/)
-  - monthly Sentinel-2 mosaics covering land worldwide at 10 m, with natural colour, near-infrared and NDVI layers
+  - monthly 10 m Sentinel-2 mosaics covering land worldwide, with natural colour, near-infrared and NDVI layers
+  - 2.5 m RGB mosaics derived from the 10 m imagery by super-resolution, subject to local availability
   - dated layers available via [TMS, WMTS and WMS](https://docs.nimbo.earth/guides/monthly-satellite-basemap-api/)
 - [**S2GLC Land Cover Map of Europe 2017**](http://s2glc.cbk.waw.pl/extension)
   - tiles in MGRS (Sentinel-2) available at [CREODIAS Finder](https://finder.creodias.eu/) (collection: S2GLC)
